@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="sk">
+<head><meta charset="utf-8"><title>KickBoost</title></head>
+<body style="background:#0B0E11;color:#fff;font-family:sans-serif;text-align:center;padding:40px">
+  <h2>Presmerovávam do KickBoost...</h2>
+  <p><a id="open" style="color:#53FC18;font-size:18px" href="#">Klikni sem, ak sa aplikácia neotvorí</a></p>
+  <script>
+    const target = "kickboost://oauth/callback" + window.location.search;
+    document.getElementById("open").href = target;
+    window.location.replace(target);
+  </script>
+</body>
+</html>
